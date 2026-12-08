@@ -106,3 +106,30 @@
   font-size: 1.35rem;
   letter-spacing: -.02em;
 }
+
+
+/* Project previews and image rendering */
+.project-card--visual { overflow: hidden; padding-top: 0; }
+.project-image {
+  display: block;
+  width: calc(100% + 50px);
+  max-width: none;
+  height: 210px;
+  margin: 0 -25px 22px;
+  object-fit: cover;
+  object-position: center;
+  background: var(--surface-2);
+  border-bottom: 1px solid var(--border);
+}
+.avatar {
+  display: block;
+  width: 112px;
+  height: 112px;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  object-position: center 35%;
+  image-rendering: auto;
+}
+@media (max-width: 620px) {
+  .project-image { height: 190px; }
+}
