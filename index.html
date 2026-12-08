@@ -1,374 +1,82 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0b1220">
-  <meta name="description" content="Priyansh Yadav — Java Backend Developer and Software Engineer focused on Java, Spring, REST APIs, databases, and scalable backend systems.">
+  <meta name="description" content="Priyansh Yadav — Software Engineer focused on Java backend development, Spring, REST APIs, databases and full-stack applications.">
   <title>Priyansh Yadav | Java Backend Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="mediaqueries.css">
 </head>
 <body>
-  <header class="site-header">
-    <nav class="navbar container" aria-label="Main navigation">
-      <a class="brand" href="#home">Priyansh<span>.</span></a>
-      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Toggle navigation">Menu</button>
-      <ul class="nav-links" id="navLinks">
-        <li><a href="#about">About</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#experience">Experience</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#education">Education</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </nav>
-  </header>
-
-  <main>
-    <section class="hero" id="home">
-      <div class="container hero-grid">
-        <div>
-          <p class="eyebrow">Software Engineer · Backend Development</p>
-          <h1>Hi, I'm <span>Priyansh Yadav.</span></h1>
-          <p class="hero-role">Java Backend Developer | Software Engineer</p>
-          <p class="hero-copy">
-            I build and improve software applications, with a growing focus on Java backend engineering,
-            REST APIs, database-driven systems, and maintainable application architecture. I bring
-            hands-on full-stack development experience and a strong interest in building reliable backend products.
-          </p>
-          <div class="button-row">
-            <a class="button primary" href="./assets/resume/Priyansh_2026.pdf" target="_blank" rel="noopener">View Resume</a>
-            <a class="button secondary" href="#contact">Get in Touch</a>
-          </div>
-          <div class="social-links" aria-label="Social profiles">
-            <a href="https://www.linkedin.com/in/priyansh10/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
-            <a href="https://github.com/Priyanshx10" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-          </div>
-        </div>
-        <aside class="hero-card">
-          <img class="avatar" src="./assets/profile-pic.jpg" alt="Portrait of Priyansh Yadav" onerror="this.style.display='none'">
-          <h2>Backend-focused engineer</h2>
-          <p>Java · Spring Framework · REST APIs · SQL · React</p>
-          <div class="quick-facts">
-            <div class="fact"><strong>2+ yrs</strong><span>Software development experience</span></div>
-            <div class="fact"><strong>Java</strong><span>Primary backend focus</span></div>
-            <div class="fact"><strong>Crio</strong><span>Backend Development Fellowship</span></div>
-            <div class="fact"><strong>India</strong><span>Open to relocation</span></div>
-          </div>
-        </aside>
-      </div>
-    </section>
-
-    <section id="about">
-      <div class="container">
-        <p class="eyebrow">A little about me</p>
-        <h2 class="section-heading">About Me</h2>
-        <div class="about-grid">
-          <div class="info-card">
-            <h3>Professional Snapshot</h3>
-            <p><strong>B.Tech in Computer Science & Engineering</strong></p>
-            <p>2+ years of software development experience across web and mobile application development.</p>
-            <p>Currently strengthening Java backend engineering through structured learning and hands-on projects.</p>
-            <div class="tag-list">
-              <span class="tag">Java</span><span class="tag">Spring</span><span class="tag">REST APIs</span>
-              <span class="tag">SQL</span><span class="tag">React</span>
-            </div>
-          </div>
-          <div class="content-card">
-            <h3>My Approach</h3>
-            <p>
-              I am a Computer Science graduate with experience developing, debugging, and maintaining
-              full-stack web and mobile applications. My development background includes JavaScript,
-              TypeScript, React, React Native, Next.js, Java, REST API integration, and relational databases.
-            </p>
-            <p>
-              In previous software roles, I contributed to reusable UI components, application features,
-              API integrations, debugging, testing, and collaboration with cross-functional engineering teams.
-              I have also worked closely with technical hiring leaders and engineering stakeholders in my
-              current recruiting role, gaining exposure to engineering teams, technical requirements, and
-              software delivery environments.
-            </p>
-            <p>
-              Through the Crio Backend Development Fellowship, I am deepening my knowledge of Core Java,
-              object-oriented programming, data structures and algorithms, HTTP, REST APIs, JSON processing,
-              testing, Gradle, Linux, and Git. I am continuing to build practical backend projects while
-              developing my skills in Spring Boot, PostgreSQL, Docker, AWS, microservices, and system design.
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="skills">
-      <div class="container">
-        <p class="eyebrow">What I work with</p>
-        <h2 class="section-heading">Technical Skills</h2>
-        <p class="section-intro">A practical overview of the technologies and engineering concepts used in my work and current learning.</p>
-        <div class="skills-grid">
-          <div class="skill-card">
-            <h3>Backend Development</h3>
-            <ul><li>Java</li><li>Spring Framework / Spring MVC</li><li>Spring Boot</li><li>Node.js / Express</li><li>REST API Development</li><li>JSON / Jackson</li><li>OOP & Exception Handling</li></ul>
-          </div>
-          <div class="skill-card">
-            <h3>Databases</h3>
-            <ul><li>PostgreSQL</li><li>MySQL</li><li>MongoDB</li><li>SQL & Query Fundamentals</li><li>Spring Data JPA / Hibernate</li></ul>
-          </div>
-          <div class="skill-card">
-            <h3>Frontend Development</h3>
-            <ul><li>JavaScript / TypeScript</li><li>React.js</li><li>React Native</li><li>Next.js</li><li>HTML5 / CSS3</li><li>Redux / Context API</li><li>Tailwind CSS</li></ul>
-          </div>
-          <div class="skill-card">
-            <h3>Testing & API Tools</h3>
-            <ul><li>JUnit 5</li><li>Mockito</li><li>Jest</li><li>React Testing Library</li><li>Playwright</li><li>Postman</li></ul>
-          </div>
-          <div class="skill-card">
-            <h3>Tools & Platforms</h3>
-            <ul><li>Git / GitHub</li><li>Gradle / Maven</li><li>Docker fundamentals</li><li>AWS fundamentals / EC2</li><li>Linux</li><li>IntelliJ IDEA / VS Code</li></ul>
-          </div>
-          <div class="skill-card">
-            <h3>Computer Science</h3>
-            <ul><li>Data Structures & Algorithms</li><li>Object-Oriented Programming</li><li>DBMS</li><li>Debugging & Problem Solving</li><li>System Design Fundamentals</li><li>Agile Collaboration</li></ul>
-          </div>
-        </div>
-        <p class="skill-note">Skill levels vary by technology. Spring Boot, cloud, Docker, microservices, and system design are active areas of development; this portfolio avoids presenting them as advanced professional specializations.</p>
-      </div>
-    </section>
-
-    <section id="experience">
-      <div class="container">
-        <p class="eyebrow">Where I've contributed</p>
-        <h2 class="section-heading">Professional Experience</h2>
-        <div class="timeline">
-          <article class="timeline-card">
-            <div class="timeline-date">Mar 2025 – Present</div>
-            <div>
-              <h3>Associate US Recruiter</h3>
-              <div class="timeline-company">LanceSoft, Inc. · Technical Recruiting</div>
-              <ul>
-                <li>Partner with Engineering Managers, Technical Program Managers, Solution Architects, and hiring leaders to understand project objectives, technical requirements, team structures, and hiring priorities.</li>
-                <li>Support technical recruiting across backend engineering, embedded systems, cloud engineering, infrastructure, distributed systems, AI/ML, firmware, and platform engineering.</li>
-                <li>Research and identify engineering talent through targeted sourcing, Boolean search strategies, professional networks, and technical talent databases.</li>
-                <li>Review resumes, technical portfolios, and candidate experience to assess alignment with role requirements, technology stacks, and engineering expectations.</li>
-                <li>Coordinate candidate pipelines and communicate with candidates and stakeholders throughout the recruiting process, supporting timely feedback and interview progression.</li>
-              </ul>
-            </div>
-          </article>
-          <article class="timeline-card">
-            <div class="timeline-date">Aug 2024 – Mar 2025</div>
-            <div>
-              <h3>Software Engineer</h3>
-              <div class="timeline-company">TechVenia · Remote</div>
-              <ul>
-                <li>Developed and maintained frontend application features for the SciVenia research platform using React.js and JavaScript.</li>
-                <li>Built and updated reusable UI components to support application functionality and a consistent user experience.</li>
-                <li>Integrated frontend components with backend services and REST APIs, collaborating with backend developers to resolve integration issues.</li>
-                <li>Investigated application defects, performed debugging and root-cause analysis, and contributed fixes to improve application stability.</li>
-                <li>Supported quality assurance through testing with Jest, React Testing Library, and Playwright, and used Postman to validate API behavior.</li>
-              </ul>
-            </div>
-          </article>
-          <article class="timeline-card">
-            <div class="timeline-date">Mar 2024 – Aug 2024</div>
-            <div>
-              <h3>Freelance Frontend Web Developer</h3>
-              <div class="timeline-company">Freelance · Remote</div>
-              <ul>
-                <li>Delivered frontend web development services for a client engagement in a remote working environment.</li>
-                <li>Worked from client-provided requirements and translated agreed scope into frontend implementation tasks.</li>
-                <li>Contributed to the development and refinement of user-facing website functionality.</li>
-                <li>Communicated project progress and coordinated feedback or requested changes with the client.</li>
-                <li>Respected confidentiality requirements; specific client, product, and implementation details remain undisclosed under the NDA.</li>
-              </ul>
-            </div>
-          </article>
-          <article class="timeline-card">
-            <div class="timeline-date">Jul 2023 – Mar 2024</div>
-            <div>
-              <h3>Software Engineer</h3>
-              <div class="timeline-company">TimeSpaceLabs Inc. · Remote</div>
-              <ul>
-                <li>Developed and maintained cross-platform mobile application features using React Native, JavaScript, and Expo.</li>
-                <li>Created reusable UI components and screens to support consistent layouts and maintainable frontend code.</li>
-                <li>Managed application state and data flow using Redux and React Context API.</li>
-                <li>Integrated REST APIs using Axios and Fetch, including support for authentication-related and application data workflows.</li>
-                <li>Collaborated with backend developers and contributed to debugging and component testing using Jest and React Native Testing Library.</li>
-              </ul>
-            </div>
-          </article>
-          <article class="timeline-card">
-            <div class="timeline-date">Jul 2022 – Jul 2023</div>
-            <div>
-              <h3>Junior Software Engineer</h3>
-              <div class="timeline-company">Albireo Tech System · Remote</div>
-              <ul>
-                <li>Developed and maintained backend application functionality using Java and Spring Framework components, including Spring MVC and Spring Web.</li>
-                <li>Implemented and supported RESTful API endpoints for application workflows and communication between client and server components.</li>
-                <li>Worked with Spring Data JPA and Hibernate to support object-relational mapping and database persistence.</li>
-                <li>Contributed to authentication and authorization functionality using Spring Security and JWT, along with request validation and structured exception handling.</li>
-                <li>Built and managed application tasks with Gradle/Maven, tested API behavior using Postman, and collaborated through Git/GitHub and code review workflows.</li>
-              </ul>
-            </div>
-          </article>
-          <article class="timeline-card">
-            <div class="timeline-date">Jan 2022 – Jun 2022</div>
-            <div>
-              <h3>Client Coordinator</h3>
-              <div class="timeline-company">Albireo Tech System</div>
-              <ul>
-                <li>Acted as a coordination point between clients and software development teams to support clear communication and requirement understanding.</li>
-                <li>Collected, clarified, and documented business requirements and user interface expectations for development teams.</li>
-                <li>Coordinated project priorities, timelines, and deliverables with relevant stakeholders.</li>
-                <li>Supported client onboarding, project walkthroughs, and preparation of project-related documentation.</li>
-                <li>Prepared progress reports and shared project updates to keep clients and internal teams aligned.</li>
-              </ul>
-            </div>
-          </article>
-        </div>
-
-        <div class="timeline-heading">
-          <h3>Earlier Experience &amp; Internships</h3>
-        </div>
-        <div class="timeline">
-          <article class="timeline-card">
-            <div class="timeline-date">Aug 2021 – Sep 2021</div>
-            <div>
-              <h3>Python Developer Intern</h3>
-              <div class="timeline-company">Universal Informatics</div>
-              <ul>
-                <li>Worked on Python development tasks and scripts supporting backend and data-processing workflows.</li>
-                <li>Explored FastAPI to build and test REST API endpoints and connect application functionality with external services.</li>
-                <li>Worked with third-party APIs and SDKs, handling structured data formats including JSON and XML.</li>
-                <li>Used Python data libraries such as Pandas and NumPy for data manipulation and processing exercises.</li>
-                <li>Practiced debugging and test development with pytest or unittest, while gaining exposure to Git, Docker, and AWS fundamentals.</li>
-              </ul>
-            </div>
-          </article>
-          <article class="timeline-card">
-            <div class="timeline-date">May 2020 – Jun 2020</div>
-            <div>
-              <h3>Web Development Intern</h3>
-              <div class="timeline-company">Universal Informatics</div>
-              <ul>
-                <li>Developed responsive web interface components using HTML, CSS, JavaScript, and React.</li>
-                <li>Practiced component-based development and React Hooks to manage UI behavior and application state.</li>
-                <li>Worked with TypeScript and frontend state-management approaches including Redux and Context API.</li>
-                <li>Integrated frontend views with REST and GraphQL APIs as part of web application exercises.</li>
-                <li>Used Git and GitHub for source control and collaborated on code review, testing, and UI refinement.</li>
-              </ul>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="projects">
-      <div class="container">
-        <p class="eyebrow">Selected work</p>
-        <h2 class="section-heading">Projects</h2>
-        <p class="section-intro">A selection of hands-on projects demonstrating backend fundamentals, Java programming, API development, and frontend engineering.</p>
-        <div class="project-grid">
-          <article class="project-card">
-            <h3>FoodFlow – Restaurant Backend</h3>
-            <p>A Java backend project with layered architecture and REST endpoints for restaurant creation and retrieval. Includes MongoDB persistence, constructor-based dependency injection, request validation, and centralized API exception handling.</p>
-            <div class="tag-list"><span class="tag">Java</span><span class="tag">Spring Boot</span><span class="tag">MongoDB</span><span class="tag">REST APIs</span><span class="tag">Gradle</span></div>
-            <div class="project-links"><a href="https://github.com/Priyanshx10/foodflow-restaurant-backend" target="_blank" rel="noopener noreferrer">View Source ↗</a></div>
-          </article>
-          <article class="project-card">
-            <h3>Banking Management System</h3>
-            <p>A console-based Java banking application supporting customer and account management, savings/current accounts, deposits, withdrawals, transfers, transaction history, validation, and custom exception handling. Packaged as an executable JAR and smoke-tested on AWS EC2.</p>
-            <div class="tag-list"><span class="tag">Java 17</span><span class="tag">OOP</span><span class="tag">Collections</span><span class="tag">Exceptions</span><span class="tag">AWS EC2</span></div>
-            <div class="project-links"><a href="https://github.com/Priyanshx10/banking-management-system" target="_blank" rel="noopener noreferrer">View Source ↗</a></div>
-          </article>
-          <article class="project-card">
-            <h3>QMoney – Stock Portfolio Application</h3>
-            <p>A Java application focused on stock portfolio management, modular application components, JSON processing, and integration with financial data APIs as part of backend development practice.</p>
-            <div class="tag-list"><span class="tag">Java</span><span class="tag">REST APIs</span><span class="tag">Jackson</span><span class="tag">Gradle</span></div>
-            <div class="project-links"><a href="https://github.com/Priyanshx10" target="_blank" rel="noopener noreferrer">GitHub Profile ↗</a></div>
-          </article>
-          <article class="project-card">
-            <h3>Pac-Man Game</h3>
-            <p>A desktop game built with Java Swing and AWT, featuring tile-based rendering, keyboard movement, collision detection, ghost movement, scoring, lives, and restart/game-over behavior.</p>
-            <div class="tag-list"><span class="tag">Java</span><span class="tag">Swing</span><span class="tag">AWT</span><span class="tag">OOP</span></div>
-            <div class="project-links"><a href="https://github.com/Priyanshx10" target="_blank" rel="noopener noreferrer">GitHub Profile ↗</a></div>
-          </article>
-          <article class="project-card">
-            <h3>Interactive iPhone Website</h3>
-            <p>An interactive product-focused website using modern frontend technologies, animation, and 3D visual elements to create an engaging browsing experience.</p>
-            <div class="tag-list"><span class="tag">Next.js</span><span class="tag">React</span><span class="tag">Three.js</span><span class="tag">GSAP</span><span class="tag">Tailwind CSS</span></div>
-            <div class="project-links">
-              <a href="https://github.com/Priyanshx10" target="_blank" rel="noopener noreferrer">GitHub Profile ↗</a>
-              <a href="https://iphone-website-priyansh.vercel.app/" target="_blank" rel="noopener noreferrer">Live Demo ↗</a>
-            </div>
-          </article>
-          <article class="project-card">
-            <h3>VideoRoom</h3>
-            <p>A responsive video discovery application built with React and JavaScript, integrating a third-party content API and a component-based UI.</p>
-            <div class="tag-list"><span class="tag">React</span><span class="tag">JavaScript</span><span class="tag">RapidAPI</span><span class="tag">Material UI</span></div>
-            <div class="project-links"><a href="https://github.com/Priyanshx10" target="_blank" rel="noopener noreferrer">GitHub Profile ↗</a><a href="https://videoroom-liart.vercel.app/" target="_blank" rel="noopener noreferrer">Live Demo ↗</a></div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="education">
-      <div class="container">
-        <p class="eyebrow">Learning journey</p>
-        <h2 class="section-heading">Education & Certifications</h2>
-        <div class="education-grid">
-          <article class="education-card">
-            <h3>Bachelor of Technology – Computer Science & Engineering</h3>
-            <p>Rajiv Gandhi Proudyogiki Vishwavidyalaya (RGPV)</p>
-            <p>Aug 2019 – Jun 2023</p>
-          </article>
-          <article class="education-card">
-            <h3>Backend Development Fellowship</h3>
-            <p>Crio.Do · Mar 2026 – Dec 2026</p>
-            <p>Java, OOP, DSA, collections, exception handling, JUnit, JSON, HTTP, REST APIs, Gradle, Linux, and Git.</p>
-          </article>
-          <article class="education-card">
-            <h3>Meta Back-End Developer</h3>
-            <p>Professional Certificate</p>
-          </article>
-          <article class="education-card">
-            <h3>Meta Front-End Developer</h3>
-            <p>Professional Certificate</p>
-          </article>
-          <article class="education-card">
-            <h3>Meta – Principles of UX/UI Design</h3>
-            <p>Certificate</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="contact">
-      <div class="container">
-        <p class="eyebrow">Let's connect</p>
-        <h2 class="section-heading">Contact Me</h2>
-        <div class="contact-card">
-          <div>
-            <h3>Have an opportunity or a project in mind?</h3>
-            <p>I'm open to connecting about Java backend development, software engineering opportunities, and collaborative projects.</p>
-            <p><a href="mailto:priyanshyadav1012@gmail.com">priyanshyadav1012@gmail.com</a></p>
-          </div>
-          <div class="button-row">
-            <a class="button primary" href="mailto:priyanshyadav1012@gmail.com">Email Me</a>
-            <a class="button secondary" href="https://www.linkedin.com/in/priyansh10/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
-            <a class="button secondary" href="https://github.com/Priyanshx10" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <div class="container footer-inner">
-      <span>© <span id="year"></span> Priyansh Yadav. All rights reserved.</span>
-      <a href="#home">Back to top ↑</a>
-    </div>
-  </footer>
-
-  <script src="script.js" defer></script>
+<header class="site-header">
+  <nav class="navbar container" aria-label="Main navigation">
+    <a class="brand" href="#home">Priyansh<span>.</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Open navigation">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li><li><a href="#experience">Experience</a></li><li><a href="#projects">Projects</a></li><li><a href="#education">Education</a></li><li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+<main>
+<section class="hero" id="home"><div class="container hero-grid">
+  <div class="hero-content">
+    <p class="eyebrow">Software Engineer · Backend Development</p>
+    <h1>Hi, I'm <span>Priyansh Yadav.</span></h1>
+    <p class="hero-role">Java Backend Developer | Software Engineer</p>
+    <p class="hero-copy">Software engineer with 2+ years of development experience building and maintaining web and mobile applications. I’m strengthening my focus on Java backend engineering, REST APIs, database-driven applications and maintainable software architecture.</p>
+    <div class="button-row"><a class="button primary" href="./assets/resume/Priy​​ansh_2026.pdf" target="_blank" rel="noopener">View Resume</a><a class="button secondary" href="#contact">Get in Touch</a></div>
+    <div class="social-links"><a href="https://www.linkedin.com/in/priyansh10/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="https://github.com/Priyanshx10" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
+  </div>
+  <aside class="hero-card"><img class="avatar" src="./assets/profile-pic.jpg" alt="Portrait of Priyansh Yadav" onerror="this.hidden=true"><h2>Backend-focused engineer</h2><p>Java · Spring Framework · REST APIs · SQL · React</p><div class="quick-facts">
+    <div class="fact"><strong>2+ years</strong><span>Software development</span></div><div class="fact"><strong>Java</strong><span>Backend focus</span></div><div class="fact"><strong>Crio</strong><span>Backend fellowship</span></div><div class="fact"><strong>India</strong><span>Open to relocation</span></div>
+  </div></aside>
+</div></section>
+<section id="about"><div class="container"><p class="eyebrow">A little about me</p><h2 class="section-heading">About Me</h2><div class="about-grid">
+  <article class="info-card"><h3>Professional Snapshot</h3><p><strong>B.Tech in Computer Science &amp; Engineering</strong></p><p>2+ years of software development experience across web and mobile application development.</p><p>Currently developing deeper expertise in Java backend engineering through Crio’s Backend Development Fellowship and practical projects.</p><div class="tag-list"><span class="tag">Java</span><span class="tag">Spring</span><span class="tag">REST APIs</span><span class="tag">SQL</span><span class="tag">React</span></div></article>
+  <article class="content-card"><h3>My Approach</h3><p>I am a Computer Science graduate with experience developing, debugging and maintaining full-stack web and mobile applications. My development background includes JavaScript, TypeScript, React, React Native, Next.js, Java, REST API integration and relational databases.</p><p>In software engineering roles, I contributed to reusable UI components, application features, API integrations, debugging, testing and collaboration with cross-functional engineering teams. In my current technical recruiting role, I work with engineering leaders to understand technical requirements, architecture expectations and engineering team needs.</p><p>Through the Crio Backend Development Fellowship, I am strengthening Core Java, object-oriented programming, data structures and algorithms, HTTP, REST APIs, JSON processing, testing, Gradle, Linux and Git. I am continuing to build practical backend projects while advancing my skills in Spring Boot, PostgreSQL, Docker, AWS, microservices and system design.</p></article>
+</div></div></section>
+<section id="skills"><div class="container"><p class="eyebrow">What I work with</p><h2 class="section-heading">Technical Skills</h2><p class="section-intro">Technologies and engineering concepts from my professional work, projects and current learning.</p><div class="skills-grid">
+  <article class="skill-card"><h3>Backend</h3><ul><li>Java</li><li>Spring Framework / Spring MVC</li><li>Spring Boot</li><li>Node.js / Express</li><li>REST APIs</li><li>JSON / Jackson</li><li>OOP &amp; exception handling</li></ul></article>
+  <article class="skill-card"><h3>Databases</h3><ul><li>PostgreSQL</li><li>MySQL</li><li>MongoDB</li><li>SQL fundamentals</li><li>Spring Data JPA / Hibernate</li></ul></article>
+  <article class="skill-card"><h3>Frontend</h3><ul><li>JavaScript / TypeScript</li><li>React.js / React Native</li><li>Next.js</li><li>HTML5 / CSS3</li><li>Redux / Context API</li><li>Tailwind CSS</li></ul></article>
+  <article class="skill-card"><h3>Testing &amp; API Tools</h3><ul><li>JUnit 5 / Mockito</li><li>Jest</li><li>React Testing Library</li><li>Playwright</li><li>Postman</li></ul></article>
+  <article class="skill-card"><h3>Tools &amp; Platforms</h3><ul><li>Git / GitHub</li><li>Gradle / Maven</li><li>Docker fundamentals</li><li>AWS fundamentals / EC2</li><li>Linux</li><li>IntelliJ IDEA / VS Code</li></ul></article>
+  <article class="skill-card"><h3>Computer Science</h3><ul><li>Data Structures &amp; Algorithms</li><li>OOP</li><li>DBMS</li><li>Debugging &amp; problem solving</li><li>System design fundamentals</li><li>Agile collaboration</li></ul></article>
+</div><p class="skill-note">Skill depth varies by technology. Spring Boot, cloud, Docker, microservices and system design remain active areas of development rather than advanced professional specializations.</p></div></section>
+<section id="experience"><div class="container"><p class="eyebrow">Where I've contributed</p><h2 class="section-heading">Professional Experience</h2><div class="timeline">
+<article class="timeline-card"><div class="timeline-date">Mar 2025 – Present</div><div><h3>Associate US Recruiter</h3><p class="timeline-company">LanceSoft, Inc. · Technical Recruiting</p><ul><li>Partner with Engineering Managers, Technical Program Managers, Solution Architects and hiring leaders to understand project objectives, technical requirements, team structures and hiring priorities.</li><li>Support technical recruiting across backend engineering, embedded systems, cloud engineering, infrastructure, distributed systems, AI/ML, firmware and platform engineering.</li><li>Identify engineering talent through targeted sourcing, Boolean search strategies, professional networks and technical talent databases.</li><li>Review resumes, technical portfolios and candidate experience for alignment with role requirements, technology stacks and engineering expectations.</li><li>Coordinate candidate pipelines and communicate with candidates and stakeholders throughout recruiting and interview processes.</li></ul></div></article>
+<article class="timeline-card"><div class="timeline-date">Aug 2024 – Mar 2025</div><div><h3>Software Engineer</h3><p class="timeline-company">TechVenia · Remote</p><ul><li>Developed and maintained frontend application features for the SciVenia research platform using React.js and JavaScript.</li><li>Built and updated reusable UI components to support application functionality and a consistent user experience.</li><li>Integrated frontend components with backend services and REST APIs, collaborating with backend developers to resolve integration issues.</li><li>Investigated application defects, performed debugging and root-cause analysis, and contributed fixes to improve application stability.</li><li>Supported quality assurance using Jest, React Testing Library and Playwright, and used Postman to validate API behavior.</li></ul></div></article>
+<article class="timeline-card"><div class="timeline-date">Mar 2024 – Aug 2024</div><div><h3>Freelance Frontend Web Developer</h3><p class="timeline-company">Freelance · Remote · NDA engagement</p><ul><li>Delivered frontend web development services for a client engagement in a remote working environment.</li><li>Worked from client-provided requirements and translated agreed scope into frontend implementation tasks.</li><li>Contributed to development and refinement of user-facing website functionality.</li><li>Communicated project progress and coordinated feedback or requested changes with the client.</li><li>Maintained client confidentiality; specific client, product and implementation details remain undisclosed under the NDA.</li></ul></div></article>
+<article class="timeline-card"><div class="timeline-date">Jul 2023 – Mar 2024</div><div><h3>Software Engineer</h3><p class="timeline-company">TimeSpaceLabs Inc. · Remote</p><ul><li>Developed and maintained cross-platform mobile application features using React Native, JavaScript and Expo.</li><li>Created reusable UI components and screens to support consistent layouts and maintainable frontend code.</li><li>Managed application state and data flow using Redux and React Context API.</li><li>Integrated REST APIs using Axios and Fetch, including authentication-related and application data workflows.</li><li>Collaborated with backend developers and contributed to debugging and component testing using Jest and React Native Testing Library.</li></ul></div></article>
+<article class="timeline-card"><div class="timeline-date">Jul 2022 – Jul 2023</div><div><h3>Junior Software Engineer</h3><p class="timeline-company">Albireo Tech System · Remote</p><ul><li>Developed and maintained backend application functionality using Java and Spring Framework components, including Spring MVC and Spring Web.</li><li>Implemented and supported RESTful API endpoints for application workflows and client-server communication.</li><li>Worked with Spring Data JPA and Hibernate for object-relational mapping and database persistence.</li><li>Contributed to authentication and authorization functionality using Spring Security and JWT, along with request validation and structured exception handling.</li><li>Managed application tasks with Gradle/Maven, tested APIs using Postman and collaborated through Git/GitHub and code reviews.</li></ul></div></article>
+<article class="timeline-card"><div class="timeline-date">Jan 2022 – Jun 2022</div><div><h3>Client Coordinator</h3><p class="timeline-company">Albireo Tech System</p><ul><li>Acted as a coordination point between clients and software development teams to support clear communication and requirement understanding.</li><li>Collected, clarified and documented business requirements and user interface expectations for development teams.</li><li>Coordinated project priorities, timelines and deliverables with relevant stakeholders.</li><li>Supported client onboarding, project walkthroughs and preparation of project documentation.</li><li>Prepared progress reports and shared project updates to keep clients and internal teams aligned.</li></ul></div></article>
+</div><h3 class="subsection-heading">Earlier Experience &amp; Internships</h3><div class="timeline">
+<article class="timeline-card"><div class="timeline-date">Aug 2021 – Sep 2021</div><div><h3>Python Developer Intern</h3><p class="timeline-company">Universal Informatics</p><ul><li>Worked on Python development tasks and scripts supporting backend and data-processing workflows.</li><li>Explored FastAPI to build and test REST API endpoints and connect application functionality with external services.</li><li>Worked with third-party APIs and SDKs, handling structured data formats including JSON and XML.</li><li>Used Pandas and NumPy for data manipulation and processing exercises.</li><li>Practiced debugging and testing with pytest or unittest, with exposure to Git, Docker and AWS fundamentals.</li></ul></div></article>
+<article class="timeline-card"><div class="timeline-date">May 2020 – Jun 2020</div><div><h3>Web Development Intern</h3><p class="timeline-company">Universal Informatics</p><ul><li>Developed responsive web interface components using HTML, CSS, JavaScript and React.</li><li>Practiced component-based development and React Hooks to manage UI behavior and application state.</li><li>Worked with TypeScript and frontend state-management approaches including Redux and Context API.</li><li>Integrated frontend views with REST and GraphQL APIs as part of web application exercises.</li><li>Used Git/GitHub and collaborated on code review, testing and UI refinement.</li></ul></div></article>
+</div></div></section>
+<section id="projects"><div class="container"><p class="eyebrow">Selected work</p><h2 class="section-heading">Projects</h2><div class="project-grid">
+<article class="project-card"><p class="project-type">JAVA · SPRING BOOT · MONGODB</p><h3>FoodFlow — Restaurant Backend</h3><p>Restaurant backend with layered Controller–Service–Repository architecture, REST endpoints, MongoDB persistence, constructor dependency injection, Jakarta validation and centralized exception handling.</p><div class="tag-list"><span class="tag">Java</span><span class="tag">Spring Boot</span><span class="tag">MongoDB</span><span class="tag">REST API</span></div><div class="project-links"><a href="https://github.com/Priyanshx10/foodflow-restaurant-backend" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></article>
+<article class="project-card"><p class="project-type">JAVA · OOP · AWS EC2</p><h3>Banking Management System</h3><p>Console-based banking application with customer and account management, savings/current accounts, deposits, withdrawals, transfers, transaction history, validation and custom exceptions; packaged as an executable JAR and deployed to EC2.</p><div class="tag-list"><span class="tag">Java</span><span class="tag">OOP</span><span class="tag">Collections</span><span class="tag">AWS EC2</span></div><div class="project-links"><a href="https://github.com/Priyanshx10/banking-management-system" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></article>
+<article class="project-card"><p class="project-type">JAVA · REST · JSON</p><h3>QMoney — Stock Portfolio Application</h3><p>Java application focused on stock portfolio workflows, financial data integration, JSON processing and modular application components.</p><div class="tag-list"><span class="tag">Java</span><span class="tag">REST APIs</span><span class="tag">Jackson</span><span class="tag">Gradle</span></div><div class="project-links"><a href="https://github.com/Priyanshx10" target="_blank" rel="noopener noreferrer">GitHub profile ↗</a></div></article>
+<article class="project-card"><p class="project-type">JAVA · SWING · OOP</p><h3>Pac-Man Game</h3><p>Desktop game built with Java Swing and AWT, featuring tile rendering, keyboard movement, collision handling, ghost movement, scoring, lives and restart behavior.</p><div class="tag-list"><span class="tag">Java</span><span class="tag">Swing</span><span class="tag">AWT</span><span class="tag">Collections</span></div><div class="project-links"><a href="https://github.com/Priyanshx10" target="_blank" rel="noopener noreferrer">GitHub profile ↗</a></div></article>
+<article class="project-card"><p class="project-type">NEXT.JS · THREE.JS · GSAP</p><h3>Interactive iPhone Website</h3><p>Interactive product-focused website using React, Next.js, Three.js, GSAP and Tailwind CSS to create animated visual experiences.</p><div class="tag-list"><span class="tag">Next.js</span><span class="tag">React</span><span class="tag">Three.js</span><span class="tag">GSAP</span></div><div class="project-links"><a href="https://iphone-website-priyansh.vercel.app/" target="_blank" rel="noopener noreferrer">Live Demo ↗</a></div></article>
+<article class="project-card"><p class="project-type">REACT · RAPIDAPI · MATERIAL UI</p><h3>VideoRoom</h3><p>Ad-free video discovery and content application built with React, JavaScript, RapidAPI and Material UI, with a responsive user interface.</p><div class="tag-list"><span class="tag">React</span><span class="tag">JavaScript</span><span class="tag">RapidAPI</span><span class="tag">Material UI</span></div><div class="project-links"><a href="https://videoroom-liart.vercel.app/" target="_blank" rel="noopener noreferrer">Live Demo ↗</a></div></article>
+</div></div></section>
+<section id="education"><div class="container"><p class="eyebrow">Learning &amp; development</p><h2 class="section-heading">Education &amp; Certifications</h2><div class="education-grid">
+<article class="education-card"><h3>B.Tech — Computer Science &amp; Engineering</h3><p>Rajiv Gandhi Proudyogiki Vishwavidyalaya (RGPV) · 2019–2023</p></article>
+<article class="education-card"><h3>Backend Development Fellowship</h3><p>Crio.Do · 2026</p><p>Java, OOP, DSA, REST, JSON, testing, Gradle, Linux and Git.</p></article>
+<article class="education-card"><h3>Meta Back-End Developer</h3><p>Professional Certificate</p></article>
+<article class="education-card"><h3>Meta Front-End Developer</h3><p>Professional Certificate</p></article>
+<article class="education-card"><h3>Meta Principles of UX/UI Design</h3><p>Professional Certificate</p></article>
+</div></div></section>
+<section id="contact"><div class="container"><p class="eyebrow">Let's connect</p><h2 class="section-heading">Contact</h2><div class="contact-card"><div><h3>Open to software engineering opportunities</h3><p>I'm open to connecting about Java backend development, software engineering opportunities and collaborative projects.</p><p><a href="mailto:priyanshyadav1012@gmail.com">priyanshyadav1012@gmail.com</a></p></div><div class="button-row"><a class="button primary" href="mailto:priyanshyadav1012@gmail.com">Email Me</a><a class="button secondary" href="https://www.linkedin.com/in/priyansh10/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a class="button secondary" href="https://github.com/Priyanshx10" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></div></div></section>
+</main>
+<footer><div class="container footer-inner"><span>© <span id="year"></span> Priyansh Yadav. All rights reserved.</span><a href="#home">Back to top ↑</a></div></footer>
+<script src="script.js" defer></script>
 </body>
 </html>
