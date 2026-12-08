@@ -7,7 +7,7 @@ Personal portfolio website for **Priyansh Yadav**, a Computer Science graduate a
 ## About
 
 - **Education:** B.Tech, Computer Science & Engineering — RGPV (2019–2023)
-- **CGPA:** 8.8/10
+- **CGPA:** 8.4/10
 - **Experience:** 2+ years across software development roles
 - **Current role:** Associate US Technical Recruiter at LanceSoft, supporting technical hiring for engineering organizations including the Zoox account
 - **Current learning:** Crio Backend Development Fellowship
