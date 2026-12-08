@@ -7,9 +7,9 @@ Personal portfolio website for **Priyansh Yadav**, a Computer Science graduate a
 ## About
 
 - **Education:** B.Tech, Computer Science & Engineering — RGPV (2019–2023)
-- **CGPA:** 8.4/10
+- **CGPA:** 8.8/10
 - **Experience:** 2+ years across software development roles
-- **Current role:** Associate US Technical Recruiter at LanceSoft
+- **Current role:** Associate US Technical Recruiter at LanceSoft, supporting technical hiring for engineering organizations including the Zoox account
 - **Current learning:** Crio Backend Development Fellowship
 - **Career focus:** Java backend development and software engineering opportunities
 
@@ -19,7 +19,7 @@ Personal portfolio website for **Priyansh Yadav**, a Computer Science graduate a
 | --- | --- | --- |
 | [FoodFlow — Restaurant Backend](https://github.com/Priyanshx10/foodflow-restaurant-backend) | Layered REST API, restaurant creation/retrieval, MongoDB persistence, constructor injection, request validation, and centralized exception handling | Java, Spring Boot, Spring Data MongoDB, Gradle |
 | [Banking Management System](https://github.com/Priyanshx10/banking-management-system) | Customer and account workflows, savings/current accounts, deposits, withdrawals, transfers, transaction history, validation, custom exceptions, and an EC2 smoke test | Java 17, OOP, Collections, AWS EC2 |
-| QMoney — Stock Portfolio Application | Financial-data API integration, JSON processing, and modular Java application components | Java, REST APIs, Jackson, Gradle |
+| VideoRoom — Video Streaming Web Application | Ad-free video discovery interface, third-party video content integration, reusable React components, and responsive UI | React, JavaScript, React Hooks, RapidAPI, Material UI, Vercel |\n| FoodFlow — Restaurant Management Backend | Layered restaurant REST APIs, MongoDB persistence, validation, dependency injection, CRUD, search, pagination, sorting, and centralized exception handling | Java 25, Spring Boot 4, Spring Data MongoDB, MongoDB, Jakarta Validation, Gradle |\n| QMoney — Stock Portfolio Application | Portfolio data processing, financial-data integration, REST API integration, and JSON processing | Java, REST APIs, Jackson, Gradle |
 | Pac-Man Game | Desktop game mechanics, tile rendering, keyboard controls, collision detection, scoring, lives, and game-state handling | Java, Swing, AWT, OOP |
 | [Interactive iPhone Website](https://iphone-website-priyansh.vercel.app/) | Interactive product-style frontend, 3D visuals, animation, responsive layout, and performance-conscious rendering | Next.js, React, Three.js, GSAP, Tailwind CSS |
 | [VideoRoom](https://videoroom-liart.vercel.app/) | Responsive video discovery interface with third-party content API integration | React, JavaScript, RapidAPI, Material UI |
@@ -40,7 +40,7 @@ Project descriptions reflect implemented work; planned enhancements are not pres
 
 ```text
 PortFolio/
-├── assets/
+├── favicon.svg\n├── assets/
 │   ├── profile-pic.jpg
 │   ├── project-1.png
 │   ├── project-2.png
@@ -81,7 +81,7 @@ This is a static HTML, CSS, and JavaScript website; no package installation or b
 
 The site is configured as a static portfolio and is associated with a Vercel project. Push changes to the connected deployment branch to trigger the configured Vercel deployment. Check the Vercel deployment status before treating a commit as live.
 
-## Contact
+## Certifications\n\n- [Meta Front-End Developer — Coursera verification](https://www.coursera.org/account/accomplishments/verify/VZT26AXFQVJS)\n- [Meta Back-End Developer — Coursera verification](https://www.coursera.org/account/accomplishments/verify/Y3WVV5WJZ56G)\n- [Meta Principles of UX/UI Design — Coursera verification](https://coursera.org/account/accomplishments/verify/A4R39885ULVT)\n\n## Contact
 
 - **Email:** [priyanshyadav1012@gmail.com](mailto:priyanshyadav1012@gmail.com)
 - **LinkedIn:** [linkedin.com/in/priyansh10](https://www.linkedin.com/in/priyansh10/)
